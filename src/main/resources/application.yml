@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: ia-service
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+openai:
+  api-key: ${OPENAI_API_KEY:""}
+  model: gpt-4o
